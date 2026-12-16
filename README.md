@@ -218,7 +218,3 @@ This repository is primarily a learning project. Suggestions, bug reports, and i
 ## License
 
 This project is licensed under the GNU General Public License v2.0 or later. See the plugin header for the license declaration.
-
----
-
-**Note:** Update the repository URL in the Git clone instructions after creating your GitHub repository.
