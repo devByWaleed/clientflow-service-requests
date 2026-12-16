@@ -1,0 +1,134 @@
+/* Main form wrapper */
+.cfr-wrapper {
+    width: 100%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
+
+/* Form layout */
+.cfr-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Individual fields */
+.cfr-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Field labels */
+.cfr-field label {
+    display: block;
+    color: #1f2937;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* Text inputs, dropdown and textarea */
+.cfr-field input,
+.cfr-field select,
+.cfr-field textarea {
+    display: block;
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 14px;
+    color: #111827;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.5;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Textarea height */
+.cfr-field textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* Focus effect */
+.cfr-field input:focus,
+.cfr-field select:focus,
+.cfr-field textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Submit button */
+.cfr-submit-button {
+    display: inline-block;
+    width: 100%;
+    padding: 14px 20px;
+    color: #ffffff;
+    background-color: #2563eb;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Submit button hover */
+.cfr-submit-button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+/* Submission notices */
+.cfr-notice {
+    margin-bottom: 20px;
+    padding: 14px 16px;
+    border-radius: 7px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Success notice */
+.cfr-success {
+    color: #166534;
+    background-color: #dcfce7;
+    border: 1px solid #86efac;
+}
+
+/* Error notice */
+.cfr-error {
+    color: #991b1b;
+    background-color: #fee2e2;
+    border: 1px solid #fca5a5;
+}
+
+/* Honeypot: hide this field from real visitors */
+.cfr-honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    .cfr-wrapper {
+        margin: 15px auto;
+        padding: 20px;
+    }
+
+    .cfr-form {
+        gap: 16px;
+    }
+}
